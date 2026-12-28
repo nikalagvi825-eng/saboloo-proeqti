@@ -1,0 +1,414 @@
+.imgfirst{
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+html,
+body{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important;
+    overscroll-behavior-x: none;
+    touch-action: pan-y;
+}
+#poto{
+    width: 100%;
+    height: 1079px;     
+}
+.zedatxt{
+    position: absolute;
+    top: 27px;
+    left: 0;
+    color: white;
+}
+#work{
+    color: white;
+}
+.header-star{
+    position: absolute;
+    top: 37px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+}
+.header-star p{
+    margin: 0;
+    color: white;
+    font-size: 48px;
+    transform: translateY(-9px);
+}
+.header-star img{
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    transform: translateY(-10px);
+}
+.design-statement{
+    position: absolute;
+    top: 500px;
+    left: 125px;
+    max-width: 390px;
+    margin: 0;
+    color: rgba(248, 219, 179, 1);
+}
+.hr1{
+    width: 63px;
+}
+.pertebi{
+    display: flex;
+    flex-direction: column;
+}
+.porebi{
+    display: flex;
+    flex-direction: column;
+}
+.work-items{
+    position: absolute;
+    top: 115px;
+    left: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 12px;
+    color: white;
+}
+.pertebi p,
+.porebi p{
+    color: white;
+    margin: 0;
+    line-height: 1.5;
+}
+.contact-block{
+    --glass-splay: 0;
+    position: absolute;
+    top: 40px;
+    left: 54px;
+    width: 173px;
+    height: 273px;
+    border-radius: 15px;
+    background:
+        linear-gradient(315deg, rgba(255,255,255,.26), transparent 42%),
+        linear-gradient(135deg, rgba(74,155,255,.12), transparent 55%),
+        rgba(5, 17, 40, 0.2);
+    -webkit-backdrop-filter: blur(4px) saturate(150%);
+    backdrop-filter: blur(4px) saturate(150%);
+    border: 1px solid rgba(255,255,255,.28);
+    box-shadow:
+        0 20px 35px rgba(5,17,40,.2),
+        inset 1px 1px 0 rgba(255,255,255,.32),
+        1px 0 0 rgba(80,190,255,.16),
+        -1px 0 0 rgba(190,105,255,.12);
+    color: white;
+}
+.contact-divider{
+    position: absolute;
+    top: 254px;
+    left: 0;
+    width: 63px;
+    margin: 0;
+}
+.contact-block > p{
+    position: absolute;
+    top: 258px;
+    left: 0;
+    color: white;
+    margin: 0;
+}
+.istoria{
+    display: flex;
+    justify-content: center;
+}
+#feelit{
+    font-size: 48px;
+    color: white;
+    margin-top: 109px;
+}
+#varskvlavi{
+    width: 60px;
+    height: 60px;
+    margin-top: 45px;
+     margin-top: 109px;
+}
+body{
+    background-color: black;
+}
+#txt2{
+    color: #ffffff;
+    font-size: 32px;
+    margin-top: 120px;
+    padding: 0 130px;
+}
+#varskv1{
+    position: relative;
+    top: 247px;
+    padding-left: 38px;
+    width: 120px;
+    height: 120px;
+}
+#varskv2{
+    position: absolute;
+    right: 60px;
+    top: 1730px;
+    width: 120px;
+    height: 120px;
+
+}
+#tetrivarskv{
+    width: 216px;
+    height: 214px;
+    
+}
+.dididivi{
+    display: flex;
+   align-items: center;
+    flex-direction: column;
+}
+.txtimg{
+    color: #ffffff;
+    margin-top: 70px;
+    display: flex;
+}
+#art{
+    font-size: 48px;
+}
+#star2{
+    width: 60px;
+    height: 60px;
+    margin-top: 51px;
+}
+#satauri{
+    font-size: 30px;
+}
+#didip{
+    font-size: 20px;
+}
+
+.bolovarsvklavebi{
+    position: relative;
+}
+#starone{
+    position: absolute;
+    right: 13px;
+    top: 120px;
+}
+#startwo{
+    position: absolute;
+    right: 15px;
+    width: 140px;
+    height: 140px;
+    top: 103px;
+}
+.potoebi{
+    margin-top: 81px;
+    display: flex;
+    justify-content: space-between;
+    padding-right: 94px;
+    padding-left: 94px;
+}
+.stars{
+    position: relative;
+}
+#star4{
+    position: absolute;
+    left: 160px;
+    width: 137px;
+    height: 140px;
+}
+#star3{
+    width: 209px;
+    height: 207px;
+}
+#star22{
+    position: absolute;
+    right: 93px;
+    width: 137px;
+    height: 140px;
+}
+.orip{
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#igstory{
+    font-size: 30px;
+    margin-bottom: 37px;
+}
+#project{
+    font-size: 30px;
+    margin-left: 355px;
+    margin-right: 355px;
+}
+.poto3{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 79px;
+    padding: 0 94px;
+    overflow: hidden;
+}
+#behance{
+    margin-top: 218px;
+    margin-bottom: 0;
+    color: #ffffff;
+    text-align: center;
+    font-size: 40px
+}
+#behancea{
+    text-decoration: underline;
+    color: #ffffff;
+}
+.potodap{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+}
+#mebevrevarskvlavi{
+    position: absolute;
+    width: 137px;
+    height: 140px;
+    left: 1250px;
+}
+#tapli{
+width: 527px;
+height: 862px;
+}
+.girldog{
+    color: #ffffff; 
+}
+#yapping{
+    position: relative;
+    top: -270px;
+    margin-right: 249px;
+    margin-left: 718px;
+    font-size: 28px;
+    margin-bottom: 341px;
+}
+#dizaineri{
+font-size: 48px;
+color: #ffffff;
+text-align: center;
+margin-top: 336px;
+}
+#meramdenestar{
+    position: absolute;
+    top: 5670px;
+    left: 1755px;
+    width: 137px;
+    height: 140px;
+}
+#tetristar{
+    position: absolute;
+    top: 6000px;
+    left: 556px;
+    width: 209px;
+    height: 207px;
+}
+.connect{
+    color: #ffffff;
+    font-size: 48px
+}
+.site-footer {
+    width: max-content;
+}
+.footdiv {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+#footstar{
+    position: absolute;
+    top: -4px;
+    width: 137px;
+    height: 140px;
+}
+#phr {
+    width: 1330px;
+    height: 0;
+    margin-left: 295px;
+    margin-right: 295px;
+}
+#email{
+    font-size: 28px;
+    margin-top: 29px;
+    color: #ffffff;
+    margin-left: 314px;
+}
+#emaildiv{
+    display: flex;
+}
+#gmail{
+    color: #ffffff;
+    margin-left: 440px;
+    font-size: 28px;
+}
+#gmailpic{
+    width: 30px;
+    height: 30px;
+    margin-left:10px;
+    margin-top: 30px;
+}
+#behance{
+    color: #ffffff;
+    font-size: 28px;
+    margin-left: 314px;
+    margin-top: 30px;
+}
+.behancee{
+    display: flex;
+     margin-top: 30px;
+}
+#behancepic{
+    width: 30px;
+    height: 30px;
+     margin-top: 30px;
+     margin-left: 10px;
+}
+#behancea{
+    color: #ffffff;
+    text-decoration: underline;
+    font-size: 28px;
+    margin-left: 397px;
+    margin-top: 30px;
+}
+.instagram{
+    display: flex;
+}
+#insta{
+    color: #ffffff;
+    font-size: 28px;
+    margin-left: 314px;
+}
+#isnapic{
+    width: 30px;
+    height: 30px;
+    margin-top: 24px;
+    margin-left: 10px;
+}
+#sido{
+    color: #ffffff;
+    font-size: 28px;
+    margin-top: 30px;
+    margin-left: 364px;
+}
+.lastdiv{
+    display: flex;
+    justify-content: center;
+}
+#sidoniaa{
+    color: #ffffff;
+    font-size: 48px;
+    margin-top: 200px;
+    margin-bottom: 50px;
+}
+.starsrar{
+    width: 90px;
+    height: 90px;
+    margin-top: 180px;
+}
